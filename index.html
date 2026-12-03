@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="RoamBharat crafts thoughtful, joyful journeys across India." />
+  <title>RoamBharat — Travel deeper into India</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="RoamBharat home"><span class="brand-mark">✦</span> Roam<span>Bharat</span></a>
+      <button class="theme-toggle" aria-label="Switch to dark theme" title="Toggle dark theme">☾</button><button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#destinations">Destinations</a>
+        <a href="#experiences">Experiences</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#stories">Stories</a>
+        <a class="nav-cta" href="#planner">Plan my trip <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Made for curious travellers</p>
+        <h1>Go far.<br /><em>Feel more.</em></h1>
+        <p class="hero-text">Thoughtful journeys across India, designed around the places, people and moments you will remember.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#planner">Start planning <span>↗</span></a>
+          <button class="text-link surprise-btn" type="button">Surprise me <span>✦</span></button>
+          <a class="text-link" href="#destinations">Explore destinations <span>↓</span></a>
+        </div>
+        <div class="hero-proof"><div class="avatar-stack"><span>AS</span><span>RK</span><span>MN</span><span>+</span></div><p><strong>4.9/5</strong> from 2,000+ happy travellers</p></div>
+      </div>
+      <div class="hero-art reveal reveal-delay">
+        <div class="sun"></div><div class="hero-card card-main"><img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1000&q=85" alt="Colourful street in Jaipur" /><div class="image-caption"><span>01</span><strong>Golden hour in Jaipur</strong><small>Rajasthan, India</small></div></div>
+        <div class="hero-card card-side"><img src="https://images.unsplash.com/photo-1602304921410-aaa6c9c3b8a3?auto=format&fit=crop&w=500&q=85" alt="Tea plantation in Munnar" /><span>Slow mornings<br /><b>in Munnar</b></span></div>
+        <div class="scribble">your<br />next story <span>↘</span></div>
+      </div>
+    </section>
+
+    <section class="strip"><div class="container strip-inner"><span>✳ Curated with care</span><span>✳ Local knowledge</span><span>✳ Small group energy</span><span>✳ Big memories</span></div></section>
+
+    <section class="section container" id="destinations">
+      <div class="section-heading"><div><p class="eyebrow">Where will you go?</p><h2>India, your way.</h2></div><a class="text-link" href="#planner">See all journeys <span>↗</span></a></div>
+      <div class="filter-row" role="group" aria-label="Filter destinations"><button class="filter active" data-filter="all">All places</button><button class="filter" data-filter="north">North</button><button class="filter" data-filter="south">South</button><button class="filter" data-filter="west">West</button><button class="filter" data-filter="east">East</button><button class="filter" data-filter="central">Central</button><button class="filter" data-filter="islands">Islands</button></div>
+      <div class="destination-grid">
+        <article class="destination-card tall" data-region="north"><div class="destination-img"><img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=85" alt="Taj Mahal at sunrise" /><span class="tag">Most loved</span><button class="save" aria-label="Save Agra">♡</button></div><div class="destination-info"><div><h3>Agra &amp; Jaipur</h3><p>Palaces, pink streets &amp; stories</p><a class="gov-link" href="https://varanasi.nic.in/tourism/" target="_blank" rel="noopener">Official UP tourism ↗</a> <a class="gov-link" href="https://www.tourism.rajasthan.gov.in/" target="_blank" rel="noopener">Rajasthan tourism ↗</a></div><strong>from ₹24,900</strong></div></article>
+        <article class="destination-card" data-region="south"><div class="destination-img"><img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=800&q=85" alt="Kerala backwaters" /><button class="save" aria-label="Save Kerala">♡</button></div><div class="destination-info"><div><h3>Kerala</h3><p>Backwaters, spice &amp; stillness</p><a class="gov-link" href="https://keralatourism.gov.in/" target="_blank" rel="noopener">Official Kerala tourism ↗</a></div><strong>from ₹19,800</strong></div></article>
+        <article class="destination-card" data-region="west"><div class="destination-img"><img src="https://images.unsplash.com/photo-1532664189809-02133fee698d?auto=format&fit=crop&w=800&q=85" alt="Goa beach" /><button class="save" aria-label="Save Goa">♡</button></div><div class="destination-info"><div><h3>Goa</h3><p>Salt air, slow days &amp; sundowners</p><a class="gov-link" href="https://goa-tourism.com/" target="_blank" rel="noopener">Official Goa tourism ↗</a></div><strong>from ₹15,500</strong></div></article>
+        <article class="destination-card" data-region="east"><div class="destination-img"><img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=800&q=85" alt="Sikkim mountain valley" /><button class="save" aria-label="Save Sikkim">♡</button></div><div class="destination-info"><div><h3>Sikkim</h3><p>Mountain air, monasteries &amp; momo</p><a class="gov-link" href="https://sikkimtourism.gov.in/" target="_blank" rel="noopener">Official Sikkim tourism ↗</a></div><strong>from ₹21,500</strong></div></article>
+        <article class="destination-card" data-region="central"><div class="destination-img"><img src="https://images.unsplash.com/photo-1561361058-c24cecae35ca?auto=format&fit=crop&w=800&q=85" alt="Varanasi ghats at sunrise" /><button class="save" aria-label="Save Varanasi">♡</button></div><div class="destination-info"><div><h3>Varanasi</h3><p>Rituals, river light &amp; timeless lanes</p><a class="gov-link" href="https://varanasi.nic.in/tourism/" target="_blank" rel="noopener">Official Varanasi tourism ↗</a></div><strong>from ₹13,900</strong></div></article>
+        <article class="destination-card" data-region="islands"><div class="destination-img"><img src="https://images.unsplash.com/photo-1589979481223-deb893043163?auto=format&fit=crop&w=800&q=85" alt="Tropical beach in the Andaman Islands" /><button class="save" aria-label="Save Andamans">♡</button></div><div class="destination-info"><div><h3>Andamans</h3><p>Clear water, coral reefs &amp; barefoot days</p><a class="gov-link" href="https://tourism.andamannicobar.gov.in/" target="_blank" rel="noopener">Official Andaman tourism ↗</a></div><strong>from ₹28,500</strong></div></article>
+      </div>
+    </section>
+
+    <section class="experience-section" id="experiences"><div class="container experience-layout"><div class="experience-copy"><p class="eyebrow">The RoamBharat difference</p><h2>Travel like you belong.</h2><p>Every trip is a little more human. We connect you with independent stays, local hosts and the kind of details you do not find in a guidebook.</p><a class="button button-dark" href="#how-it-works">Why travel with us <span>↗</span></a></div><div class="experience-list"><button type="button" class="experience-item" aria-expanded="false"><span class="number">01</span><span><strong>Small moments, thoughtfully planned</strong><small>A chai stop, a quiet lane, a sunset boat ride — we leave space for magic.</small></span><span class="plus">+</span></button><button type="button" class="experience-item" aria-expanded="false"><span class="number">02</span><span><strong>People over checklists</strong><small>Meet the makers, cooks and storytellers who make each place feel alive.</small></span><span class="plus">+</span></button><button type="button" class="experience-item" aria-expanded="false"><span class="number">03</span><span><strong>Good for you, better for the place</strong><small>Responsible choices that put more value back into local communities.</small></span><span class="plus">+</span></button></div></div></section>
+
+    <section class="section container" id="how-it-works"><div class="section-heading"><div><p class="eyebrow">A better way to travel</p><h2>From “maybe” to<br />memories.</h2></div><p class="heading-note">Your trip, your pace, our local know-how.<br />It starts with a simple hello.</p></div><div class="steps"><div class="step"><span>01</span><h3>Tell us what moves you</h3><p>Share your dates, your mood and the kind of stories you want to bring home.</p></div><div class="step"><span>02</span><h3>We make it personal</h3><p>Your travel designer brings together a route that feels unmistakably yours.</p></div><div class="step"><span>03</span><h3>You just show up</h3><p>With a local contact, thoughtful details and room for the unexpected.</p></div></div></section>
+
+    <section class="planner-section" id="planner"><div class="container planner-grid"><div><p class="eyebrow">Let’s make a plan</p><h2>Your next chapter<br /><em>starts here.</em></h2><p>Tell us a little about your dream trip and our travel designers will be in touch within one working day.</p><div class="planner-note">✦ No pressure. Just good ideas.</div></div><form class="planner-form" id="planner-form"><label>Your name<input name="name" placeholder="e.g. Aanya Sharma" required /></label><label>Where do you want to go?<select name="destination" required><option value="">Pick a destination</option><option>Rajasthan</option><option>Kerala</option><option>Goa</option><option>Himalayas</option><option>North-East India</option><option>Varanasi</option><option>Andaman Islands</option><option>Not sure yet</option></select></label><label>What kind of trip sounds good?<select name="style"><option>Culture &amp; history</option><option>Beach &amp; slow travel</option><option>Food &amp; local life</option><option>Nature &amp; adventure</option><option>Wellness &amp; reset</option><option>Family holiday</option></select></label><div class="form-row"><label>When?<input name="date" type="month" required /></label><label>Travellers<input name="travellers" type="number" min="1" max="20" value="2" required /></label></div><label>Approximate budget<select name="budget"><option>₹15,000 – ₹30,000 per person</option><option>₹30,000 – ₹60,000 per person</option><option>₹60,000+ per person</option><option>Help me decide</option></select></label><button class="button button-primary" type="submit">Start my trip <span>↗</span></button><p class="form-message" aria-live="polite"></p></form></div></section>
+
+    <section class="stories section container" id="stories"><div class="section-heading"><div><p class="eyebrow">Kind words from the road</p><h2>Stories worth sharing.</h2></div><div class="slider-controls"><button class="slider-prev" aria-label="Previous story">←</button><button class="slider-next" aria-label="Next story">→</button></div></div><div class="testimonial"><div class="quote-mark">“</div><blockquote id="quote">RoamBharat made our first trip to India feel effortless and full of surprises. The best bits were the ones we could never have found ourselves.</blockquote><div class="quote-person"><span class="person-avatar">NP</span><div><strong id="quote-name">Nisha &amp; Pranav</strong><small id="quote-meta">Mumbai to Kerala · 10 days</small></div></div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-top"><a class="brand" href="#top"><span class="brand-mark">✦</span> Roam<span>Bharat</span></a><p>Go far. Feel more.</p><form class="newsletter" id="newsletter"><label for="email">Get good travel stories in your inbox</label><div><input id="email" type="email" placeholder="Your email address" required /><button aria-label="Subscribe">↗</button></div><small class="newsletter-message" aria-live="polite"></small></form></div><div class="container footer-bottom"><span>© 2025 RoamBharat</span><span>Made for meaningful journeys in India</span><span><a href="#top">Instagram</a> · <a href="#top">Pinterest</a></span></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
